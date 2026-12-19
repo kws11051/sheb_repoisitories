@@ -1,3 +1,2 @@
 
 
-console.log("Start Project");
